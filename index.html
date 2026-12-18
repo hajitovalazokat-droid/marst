@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARS Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginPage">
+
+    <header class="login-header">
+        <div class="logo">
+            <h2>MARS<span>°</span></h2>
+            <small>IT School</small>
+        </div>
+        <div class="language">🌐 O'z'b</div>
+    </header>
+
+    <main class="login-main">
+        <div class="login-card">
+
+            <div class="card-top">
+                <div class="logo">
+                    <h2>MARS<span>°</span></h2>
+                    <small>IT School</small>
+                </div>
+                <a href="#" class="offer">Offerta imzolash ↗</a>
+            </div>
+
+            <h1>Spacega xush kelibsiz</h1>
+
+            <div class="tabs">
+                <button class="tab active" type="button">O‘quvchiman</button>
+                <button class="tab" type="button">Ota-onaman</button>
+            </div>
+
+            <form id="loginForm">
+
+                <input
+                    type="text"
+                    id="userId"
+                    placeholder="Modme Id or Phone number"
+                    autocomplete="off"
+                    required
+                >
+
+                <div class="password-box">
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Password"
+                        required
+                    >
+
+                    <button type="button" id="togglePassword">
+                        <svg id="eyeIcon" viewBox="0 0 24 24">
+                            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <p id="errorMessage"></p>
+
+                <a href="#" class="qr">QR code orqali kirish</a>
+
+                <button type="submit" id="submitBtn" disabled>
+                    Подтвердить
+                </button>
+
+            </form>
+
+        </div>
+    </main>
+
+</div>
+
+
+<!-- DASHBOARD -->
+
+<div id="dashboardPage" class="hidden">
+
+    <aside class="sidebar">
+
+        <div class="mars-icon">M</div>
+
+        <div class="side-icons">
+            <div class="side-icon selected">⌂</div>
+            <div class="side-icon">▣</div>
+            <div class="side-icon">🎮</div>
+            <div class="side-icon">‹/›</div>
+            <div class="side-icon">▤</div>
+            <div class="side-icon">♛</div>
+            <div class="side-icon">▦</div>
+            <div class="side-icon">🏆</div>
+            <div class="side-icon">♧</div>
+            <div class="side-icon">▤</div>
+        </div>
+
+        <div class="student">👨🏻‍🎓</div>
+
+    </aside>
+
+    <header class="dash-header">
+        <h3>Asosiy</h3>
+
+        <div class="header-right">
+            <div class="coin">🪙 342</div>
+            <div class="energy">⚡ 20 090</div>
+
+            <div class="themes">
+                <span>ESKI</span>
+                <span class="active-theme">YO'LAK</span>
+                <span>🔒 PIXEL</span>
+                <span>🔒 NEON</span>
+            </div>
+
+            <span class="bell">♧</span>
+            <div class="avatar">👨🏻</div>
+        </div>
+    </header>
+
+    <main class="dashboard-content">
+
+        <section class="lesson-card">
+
+            <div class="lesson-info">
+
+                <div class="module-label">
+                    [NEW] FRONT-END · MODUL 5 ·
+                    <span>5-DARAJA ⌄</span>
+                </div>
+
+                <h1>For va forEach</h1>
+
+                <p class="progress-text">10 / 12 dars · 83%</p>
+
+                <div class="progress">
+                    <div></div>
+                </div>
+
+                <div class="lesson-buttons">
+                    <button>BOSHLASH</button>
+                    <button>Modul haqida</button>
+                </div>
+
+            </div>
+
+            <section class="tasks">
+
+                <div class="task-header">
+                    <div class="sun">☀️</div>
+
+                    <div class="streak">
+                        <span>▦</span>
+                        <span>⚡</span>
+                        <span>✓</span>
+                    </div>
+
+                    <div class="streak-text">
+                        <strong>
+                            BUGUNGI KOMETA · 1 / 3 · 🔥 KETMA-KET
+                            2 KUN — HAR KUNI +1 COIN
+                        </strong>
+                        <p>MARSTYPE: bugungi kometa</p>
+                    </div>
+
+                    <div class="timer">◴ 8:00</div>
+                    <button class="play-btn">O'ynash →</button>
+                </div>
+
+                <div class="task-row blue">
+                    <span>▦</span>
+                    <strong>MARSTYPE: bugungi kometa</strong>
+                    <span class="minus">−</span>
+                    <button>?</button>
+                </div>
+
+                <div class="task-row">
+                    <span>⚡</span>
+                    <strong>Xatosiz jang</strong>
+                    <span class="minus">−</span>
+                    <button>?</button>
+                </div>
+
+                <div class="task-row green">
+                    <span>✓</span>
+                    <strong>MARSTYPE: aniq mashq 95%</strong>
+                    <strong class="reward">+1 coin</strong>
+                    <button>?</button>
+                </div>
+
+                <p class="task-description">
+                    Har bir vazifa uchun +1 coin, uchalasi uchun +2.
+                    Ertaga yangi uchlik.
+                </p>
+
+                <p class="task-description">
+                    🔥 Ketma-ket yig'ilgan kunlar: 2-kundan +1 coin,
+                    15-kundan +2 coin, 30-kundan +3 coin.
+                </p>
+
+            </section>
+        </section>
+    </main>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
